@@ -1,0 +1,6 @@
+{
+  "name": "Curadoria QA",
+  "description": "Plataforma 100% client-side de curadoria de qualidade de atendimento com motor de regras determinístico, Base de Conhecimento local, priorização P1-P4, cards de ensino, exportação segura CSV/TSV, consolidado com gráficos e Gerador de Matinal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
